@@ -98,7 +98,7 @@ object `package` extends Module {
         "almond.ScalaKernel",
         "--connection-file",
         "{connection_file}",
-        // Have `import $ivy.`sh.almond::json-api-jackson:_`` load the version we just built, from
+        // Have `//> using dep sh.almond::json-api-jackson:_` load the version we just built, from
         // our local repository
         "--extra-repository",
         localRepo().path.toNIO.toRealPath().toUri.toASCIIString,
